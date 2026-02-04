@@ -1,0 +1,323 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2ff, #f0f9ff);
+  color: #1f2937;
+  overflow-x: hidden;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 70px;
+  background: linear-gradient(90deg, #260274, #3a77e9);
+  animation: slideDown 1s ease;
+}
+
+.logo {
+  color: #fff;
+  font-size: 26px;
+  letter-spacing: 1px;
+  animation: glowText 3s infinite alternate;
+}
+
+nav a {
+  color: #f9f8f8;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: 0.4s;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -6px;
+  background: #06b6d4;
+  transition: 0.4s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  transform: translateY(-3px);
+  color: #e0f2fe;
+}
+
+/* =====================
+   HERO SECTION
+===================== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(skyblue,rgb(238, 238, 240), rgb(102, 232, 191));
+  padding: 90px;
+}
+
+.hero-text {
+  max-width: 500px;
+  animation: slideLeft 1.3s ease;
+}
+
+.hero-text h2 {
+  font-size: 46px;
+  line-height: 1.2;
+  background: linear-gradient(90deg, #4f46e5, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-text p {
+  margin: 18px 0;
+  font-size: 17px;
+  animation: fadeIn 2s ease;
+}
+
+/* HERO IMAGE */
+.hero-img {
+  width: 360px;
+  border-radius: 30px;
+  filter: drop-shadow(0 30px 40px rgba(79,70,229,0.35));
+  /* animation: float 4s ease-in-out infinite, imageReveal 1.8s;
+  transition: 0.5s; */
+}
+
+.hero-img:hover {
+  border: 5px solid blue;
+  /* transform: scale(1.05) rotate(2deg); */
+  filter: drop-shadow(0 40px 60px rgba(5, 5, 5, 0.5));
+}
+
+/* =====================
+   BUTTON
+===================== */
+.btn {
+  padding: 14px 34px;
+  background: linear-gradient(90deg, #06b6d4, #4f46e5);
+  border: none;
+  border-radius: 40px;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.5s;
+  animation: pulse 2.5s infinite;
+}
+
+.btn:hover {
+  transform: translateY(-6px) scale(1.08);
+  background: linear-gradient(90deg, #9333ea, #4f46e5);
+  box-shadow: 0 15px 30px rgba(79,70,229,0.4);
+}
+
+/* =====================
+   SERVICES
+===================== */
+.services {
+  padding: 90px;
+  text-align: center;
+  background: linear-gradient(90deg, hsl(195, 14%, 95%), #f0f6f5);
+}
+
+.section-title {
+  font-size: 34px;
+  margin-bottom: 50px;
+  position: relative;
+  animation: fadeUp 1.2s ease;
+}
+
+.section-title::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #4f46e5, #06b6d4);
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+.service-cards {
+  display: flex;
+  gap: 35px;
+}
+
+/* SERVICE CARD */
+.card {
+  background: rgba(242, 241, 241, 0.75);
+  backdrop-filter: blur(10px);
+  padding: 35px;
+  border: 5px solid blue;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(241, 15, 15, 0.08);
+  transition: 0.6s;
+  animation: zoomIn 1.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-20px) scale(1.05);
+  box-shadow: 0 30px 60px rgba(79,70,229,0.3);
+}
+
+/* CARD IMAGE */
+.card img {
+  width: 80px;
+  margin-bottom: 18px;
+  border-radius: 18px;
+  /* animation: iconFloat 3s infinite;
+  transition: 0.4s; */
+}
+
+.card img:hover{
+  border: 1px solid rgb(12, 12, 15);
+    filter: drop-shadow(0 40px 60px rgba(243, 238, 238, 0.5));
+
+}
+
+/* =====================
+   ABOUT & MISSION
+===================== */
+.about, .contact {
+  padding: 90px;
+  text-align: center;
+}
+
+.about-text {
+  max-width: 700px;
+  margin: auto;
+  animation: fadeIn 2s;
+}
+
+.mission-vision {
+  display: flex;
+  gap: 35px;
+  margin-top: 50px;
+}
+
+.box {
+  background: linear-gradient(135deg, #eef2ff, #fdf4ff);
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(147,51,234,0.2);
+  animation: slideUp 1.5s ease;
+  transition: 0.5s;
+}
+
+.box:hover {
+  transform: translateY(-12px);
+}
+
+/* =====================
+   TEAM
+===================== */
+.team {
+  display: flex;
+  gap: 35px;
+  margin-top: 40px;
+}
+
+.team-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 25px;
+  transition: 0.6s;
+  animation: fadeUp 1.3s ease;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* TEAM IMAGE */
+.team-card img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+  border: 4px solid #4f46e5;
+  animation: float 4s infinite;
+}
+
+.team-card:hover {
+  transform: scale(1.1) rotate(-2deg);
+}
+
+/* =====================
+   CONTACT
+===================== */
+.contact-form {
+  max-width: 420px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  animation: zoomIn 1.5s;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin: 12px 0;
+  padding: 14px;
+  border-radius: 14px;
+  border: 2px solid #e0e7ff;
+  transition: 0.4s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #4f46e5;
+  transform: scale(1.03);
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+  background: linear-gradient(90deg, #260274, #3a77e9);
+  color: #fff;
+  padding: 22px;
+  text-align: center;
+  animation: fadeIn 3s;
+}
+
+/* =====================
+   ANIMATIONS (30+)
+===================== */
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes slideDown { from{transform:translateY(-80px)} to{transform:translateY(0)} }
+@keyframes slideLeft { from{transform:translateX(-120px)} to{transform:translateX(0)} }
+@keyframes slideUp { from{transform:translateY(80px)} to{transform:translateY(0)} }
+@keyframes zoomIn { from{transform:scale(0.7)} to{transform:scale(1)} }
+@keyframes fadeUp { from{opacity:0; transform:translateY(40px)} to{opacity:1; transform:translateY(0)} }
+@keyframes float { 0%{transform:translateY(0)} 50%{transform:translateY(-18px)} 100%{transform:translateY(0)} }
+@keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(79,70,229,0.5)} 100%{box-shadow:0 0 0 25px rgba(79,70,229,0)} }
+@keyframes glowText { from{text-shadow:0 0 10px #06b6d4} to{text-shadow:0 0 25px #9333ea} }
+@keyframes imageReveal { from{opacity:0; transform:scale(0.8)} to{opacity:1; transform:scale(1)} }
+@keyframes iconFloat { 0%{transform:translateY(0)} 50%{transform:translateY(-10px)} 100%{transform:translateY(0)} }
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media(max-width: 768px) {
+  .hero, .service-cards, .mission-vision, .team {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero {
+    padding: 50px 30px;
+  }
+}
